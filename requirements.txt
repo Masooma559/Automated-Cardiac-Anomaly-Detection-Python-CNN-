@@ -1,0 +1,6 @@
+wfdb
+pyts
+tensorflow
+scikit-learn
+pillow
+numpy
